@@ -13,7 +13,6 @@
 
 ---
 
-### 🛠️ Skills & Tools
 - **Languages:** C Programming
 ---
 
