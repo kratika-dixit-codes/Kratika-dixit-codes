@@ -11,11 +11,6 @@
 - **[Tic-Tac-Toe Game in C](https://github.com):** A classic two-player terminal game built using C logic and arrays.
 - **[Snake Game in C](https://github.com):** A real-time console game featuring dynamic tail growth and high-score tracking. *(Note: Update this link if you rename your repository)*
 
----
-
-- **Languages:** C Programming
----
-
 ### 🎯 Current Goals
 - Complete all core C programming concepts (Pointers, Structures, File Handling).
 - Build more logic-based mini-projects.
